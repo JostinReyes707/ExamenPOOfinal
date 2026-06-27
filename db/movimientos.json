@@ -1,0 +1,12 @@
+[
+  {
+    "table": "movimientos",
+    "id": 1782483904688,
+    "productoId": 1782482392991,
+    "productoNombre": "Llantas",
+    "tipo": "salida",
+    "cantidad": 2,
+    "detalle": "compra de dos llantas al contado",
+    "fecha": "2026-06-26T14:25:04.688Z"
+  }
+]

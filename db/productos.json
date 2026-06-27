@@ -1,0 +1,11 @@
+[
+  {
+    "table": "productos",
+    "id": 1782482392991,
+    "nombre": "Llantas",
+    "codigo": "12345674245",
+    "precio": 3000,
+    "stock": 18,
+    "categoria": "Automotris"
+  }
+]
